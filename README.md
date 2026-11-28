@@ -42,7 +42,7 @@ Edit the `CONFIG` object near the top of the `<script>` section to match your en
 
 ```js
 const CONFIG = {
-  userName: 'Dani',
+  userName: 'USER',
   quickLight: 'light.your_light',
   rooms: [{ name: 'Lamp', entity: 'light.your_lamp' }, /* … */],
   lights: ['light.a', 'light.b'],
@@ -50,7 +50,7 @@ const CONFIG = {
   nightMode: 'input_boolean.night_mode',
   scenes: [{ id: 'scene.reading', name: 'Reading', icon: 'book' }, /* book | reel | moon */],
   climate: null,               // 'climate.thermostat', or null to show room sensors instead
-  climateRooms: [{ name: 'Sala', temp: 'sensor.x_temperature', hum: 'sensor.x_humidity' }],
+  climateRooms: [{ name: 'LIVING', temp: 'sensor.x_temperature', hum: 'sensor.x_humidity' }],
   weather: 'weather.home',
   alarm: 'alarm_control_panel.your_alarm',
   cameras: [{ id: 'camera.front', name: 'Front', motion: 'binary_sensor.front_motion' }],
