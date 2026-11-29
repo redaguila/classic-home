@@ -799,10 +799,10 @@ const CONFIG = {
   ],
   climate: null,                                         // no thermostat yet — card shows room sensors instead
   climateRooms: [
-    { name: 'Sala',    temp: 'sensor.snzb_02d_sonoff_a440044f03_temperature', hum: 'sensor.snzb_02d_sonoff_a440044f03_humidity' },
-    { name: 'Bedroom', temp: 'sensor.snzb_02p_sonoff_a44004502e_temperature', hum: 'sensor.snzb_02p_sonoff_a44004502e_humidity' },
+    { name: 'Sala',    temp: 'sensor.sonoff_snzb_02d_temperature', hum: 'sensor.sonoff_snzb_02d_humidity' },
+    { name: 'Bedroom', temp: 'sensor.sonoff_bed_sensor_temperature', hum: 'sensor.sonoff_bed_sensor_humidity' },
     { name: 'Kitchen', temp: 'sensor.kitchen_kitchen_temperature',            hum: 'sensor.kitchen_kitchen_humidity' },
-    { name: 'Bath',    temp: 'sensor.bath_sonoff_a440044f01_temperature',     hum: 'sensor.bath_sonoff_a440044f01_humidity' },
+    { name: 'Bath',    temp: 'sensor.bath_sonoff_bath_sensor_temperature',     hum: 'sensor.bath_sonoff_bath_sensor_humidity' },
   ],
   media: [
     { id: 'media_player.shield_android_tv_2', name: 'SHIELD TV', kind: 'movie' },   // Android TV Remote (real on/off + current app)
